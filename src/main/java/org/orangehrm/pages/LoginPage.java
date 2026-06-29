@@ -38,6 +38,7 @@ public class LoginPage {
     public void clickLoginButton(){
         loginBtn.click();
         System.out.println("clicked on login button");
+        System.out.println("Login is complete");
     }
 }
 
